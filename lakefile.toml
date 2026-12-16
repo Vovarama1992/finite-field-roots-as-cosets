@@ -1,9 +1,9 @@
-name = "lean-portfolio"
+name = "finite-field-roots-as-cosets"
 version = "0.1.0"
-defaultTargets = ["LeanPortfolio"]
+defaultTargets = ["FiniteFieldRoots"]
 
 [[lean_lib]]
-name = "LeanPortfolio"
+name = "FiniteFieldRoots"
 
 [[require]]
 name = "mathlib"
